@@ -38,5 +38,4 @@ with open(FILENAME, "w", encoding="utf-8") as f:
 # --- ユーザー一覧表示 ---
 print("\n登録されているユーザー一覧：")
 for user in users:
-    print(f'{user["name"]}さん：{user["age"]}歳')
-    
+    print(f'{user["name"]} さん：{user["age"]} 歳')
